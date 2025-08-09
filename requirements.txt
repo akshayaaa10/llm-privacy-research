@@ -1,0 +1,46 @@
+# LLM Privacy Research Requirements
+
+# Core ML Libraries
+torch>=2.0.0
+transformers>=4.30.0
+tokenizers>=0.13.0
+accelerate>=0.20.0
+bitsandbytes>=0.39.0
+
+# Data Processing
+numpy>=1.21.0
+pandas>=1.5.0
+scikit-learn>=1.0.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# Jupyter Notebooks
+jupyter>=1.0.0
+notebook>=6.4.0
+ipywidgets>=7.6.0
+
+# Development Tools
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0
+mypy>=0.950
+
+# Privacy and Security
+cryptography>=3.4.0
+differential-privacy>=1.1.0
+
+# Utilities
+tqdm>=4.64.0
+requests>=2.28.0
+python-dotenv>=0.19.0
+pyyaml>=6.0
+
+# Optional GPU Support
+# nvidia-ml-py3>=7.352.0  # Uncomment for GPU monitoring
+
+# Development Dependencies (optional)
+# pre-commit>=2.20.0      # Uncomment for development
+# sphinx>=5.0.0           # Uncomment for documentation

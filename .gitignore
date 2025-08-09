@@ -1,0 +1,129 @@
+# LLM Privacy Research .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# HuggingFace cache
+.cache/
+models/
+tokenizers/
+
+# Large model files
+*.bin
+*.safetensors
+*.h5
+
+# Data files
+data/raw/
+data/processed/
+*.csv
+*.json
+*.parquet
+
+# Results and outputs
+results/*.json
+results/*.png
+results/*.pdf
+results/experiments/
+logs/
+outputs/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Documentation
+docs/_build/
+docs/build/
+
+# Testing
+.coverage
+.pytest_cache/
+.tox/
+htmlcov/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# API keys and secrets (IMPORTANT!)
+*.key
+*.pem
+secrets.json
+config/secrets.yaml
+.secrets
+
+# Large datasets
+*.zip
+*.tar.gz
+*.7z
+
+# Weights and biases
+wandb/
+
+# TensorBoard
+runs/
+tensorboard/
+
+# CUDA
+*.cu.cache
