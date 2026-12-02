@@ -2,9 +2,12 @@
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-orange.svg)](https://pytorch.org/)
+[![arXiv](https://img.shields.io/badge/arXiv-2508.14062-b31b1b.svg)](https://arxiv.org/abs/2508.14062)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Overview
+
+**Paper:** [Assessing and Mitigating Data Memorization Risks in Fine-Tuned Large Language Models](https://arxiv.org/abs/2508.14062) (Badrinath Ramakrishnan, Akshaya Balaji, 2025)
 
 This research project demonstrates **data memorization risks in Large Language Models (LLMs)** and provides **effective privacy protection methods**. Our findings show that fine-tuning can increase data leakage by up to 60%, while proper protection techniques can reduce it to 0%.
 
@@ -20,7 +23,7 @@ This research project demonstrates **data memorization risks in Large Language M
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/llm-privacy-research.git
+git clone https://github.com/akshayaaa10/llm-privacy-research.git
 cd llm-privacy-research
 pip install -r requirements.txt
 ```
@@ -131,10 +134,10 @@ This code accompanies our research paper: **"Assessing and Mitigating Data Memor
 
 ### Citation
 ```bibtex
-@article{llm_privacy_2025,
+@article{ramakrishnan2025memorization,
     title={Assessing and Mitigating Data Memorization Risks in Fine-Tuned Large Language Models},
-    author={Your Name},
-    journal={arXiv preprint},
+    author={Ramakrishnan, Badrinath and Balaji, Akshaya},
+    journal={arXiv preprint arXiv:2508.14062},
     year={2025}
 }
 ```
